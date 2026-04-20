@@ -1,0 +1,144 @@
+{
+  "report_date": "2026-03-20",
+  "asset_manager": "Global Alpha Capital",
+  "funds": {
+    "LU000000001": {
+      "fund_name": "Global Equity Opportunities Fund",
+      "currency": "USD",
+      "aum": 1250000000,
+      "nav": 152.34,
+      "ytd_return": 0.084,
+      "inception_date": "2018-06-15",
+      "benchmark": "MSCI World Index",
+      "volatility_1y": 0.145,
+      "sharpe_ratio_1y": 1.12,
+      "sector_allocation": {
+        "Technology": 0.32,
+        "Financials": 0.18,
+        "Healthcare": 0.14,
+        "Consumer Discretionary": 0.12,
+        "Others": 0.24
+      },
+      "top_holdings": [
+        { "name": "Apple Inc.", "weight": 0.065 },
+        { "name": "Microsoft Corp.", "weight": 0.058 },
+        { "name": "NVIDIA Corp.", "weight": 0.052 }
+      ]
+    },
+    "LU000000002": {
+      "fund_name": "US Growth Equity Fund",
+      "currency": "USD",
+      "aum": 980000000,
+      "nav": 134.89,
+      "ytd_return": 0.102,
+      "inception_date": "2019-03-20",
+      "benchmark": "S&P 500 Index",
+      "volatility_1y": 0.162,
+      "sharpe_ratio_1y": 1.05,
+      "sector_allocation": {
+        "Technology": 0.41,
+        "Healthcare": 0.15,
+        "Consumer Discretionary": 0.18,
+        "Financials": 0.10,
+        "Others": 0.16
+      },
+      "top_holdings": [
+        { "name": "Amazon.com Inc.", "weight": 0.072 },
+        { "name": "Meta Platforms Inc.", "weight": 0.061 },
+        { "name": "Alphabet Inc.", "weight": 0.055 }
+      ]
+    },
+    "LU000000003": {
+      "fund_name": "European Equity Fund",
+      "currency": "EUR",
+      "aum": 760000000,
+      "nav": 101.45,
+      "ytd_return": 0.067,
+      "inception_date": "2020-07-10",
+      "benchmark": "MSCI Europe Index",
+      "volatility_1y": 0.138,
+      "sharpe_ratio_1y": 0.98,
+      "sector_allocation": {
+        "Financials": 0.22,
+        "Industrials": 0.20,
+        "Healthcare": 0.16,
+        "Consumer Staples": 0.14,
+        "Others": 0.28
+      },
+      "top_holdings": [
+        { "name": "ASML Holding NV", "weight": 0.064 },
+        { "name": "Nestlé SA", "weight": 0.059 },
+        { "name": "LVMH Moët Hennessy", "weight": 0.053 }
+      ]
+    },
+    "LU000000004": {
+      "fund_name": "Asia Pacific Equity Fund",
+      "currency": "USD",
+      "aum": 650000000,
+      "nav": 118.72,
+      "ytd_return": 0.091,
+      "inception_date": "2021-02-15",
+      "benchmark": "MSCI AC Asia Pacific Index",
+      "volatility_1y": 0.155,
+      "sharpe_ratio_1y": 1.03,
+      "sector_allocation": {
+        "Technology": 0.35,
+        "Financials": 0.20,
+        "Consumer Discretionary": 0.17,
+        "Industrials": 0.11,
+        "Others": 0.17
+      },
+      "top_holdings": [
+        { "name": "Taiwan Semiconductor", "weight": 0.069 },
+        { "name": "Samsung Electronics", "weight": 0.062 },
+        { "name": "Tencent Holdings", "weight": 0.057 }
+      ]
+    },
+    "LU000000005": {
+      "fund_name": "Emerging Markets Equity Fund",
+      "currency": "USD",
+      "aum": 540000000,
+      "nav": 95.33,
+      "ytd_return": 0.076,
+      "inception_date": "2020-11-05",
+      "benchmark": "MSCI Emerging Markets Index",
+      "volatility_1y": 0.172,
+      "sharpe_ratio_1y": 0.89,
+      "sector_allocation": {
+        "Technology": 0.28,
+        "Financials": 0.23,
+        "Materials": 0.14,
+        "Energy": 0.12,
+        "Others": 0.23
+      },
+      "top_holdings": [
+        { "name": "Alibaba Group", "weight": 0.071 },
+        { "name": "Reliance Industries", "weight": 0.064 },
+        { "name": "Petrobras", "weight": 0.058 }
+      ]
+    },
+    "LU000000006": {
+      "fund_name": "Global Sustainable Equity Fund",
+      "currency": "EUR",
+      "aum": 880000000,
+      "nav": 143.67,
+      "ytd_return": 0.088,
+      "inception_date": "2019-05-30",
+      "benchmark": "MSCI World ESG Index",
+      "volatility_1y": 0.140,
+      "sharpe_ratio_1y": 1.10,
+      "sector_allocation": {
+        "Technology": 0.30,
+        "Healthcare": 0.20,
+        "Industrials": 0.18,
+        "Consumer Discretionary": 0.12,
+        "Others": 0.20
+      },
+      "top_holdings": [
+        { "name": "Tesla Inc.", "weight": 0.066 },
+        { "name": "Novo Nordisk", "weight": 0.061 },
+        { "name": "Schneider Electric", "weight": 0.055 }
+      ]
+    }
+  }
+}
